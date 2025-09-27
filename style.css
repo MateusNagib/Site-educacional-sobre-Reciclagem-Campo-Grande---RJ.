@@ -1,0 +1,307 @@
+body { /*cor de fundo da página*/
+    background-color: #84948c;
+    margin: 0;
+    padding: 0;
+  }
+    header {
+      background-color: #f0f0f0; /* cinza claro */
+      padding: 20px;
+    }
+    nav ul {
+      list-style: none;       /* remove marcadores */
+      margin: 0;
+      padding: 0;
+      display: flex;          /* deixa em linha */
+      gap: 15px;              /* espaço entre links */
+    }
+    nav a {
+      text-decoration: none;  /* sem sublinhado */
+      color: #000;            /* letras pretas */
+      font-weight: bold;
+    }
+    .caixalocais{
+  display: flex;
+  background-color:#CCEA8D;
+  border-radius: 15px;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1);
+  flex-direction: row;
+  align-items: center;
+  padding: 20px;
+  width: 85vw;
+  margin: 20px auto; 
+
+}
+.descricao{
+  font-size: 1.2vw;
+  margin-right: 20px;
+  line-height: 1.5;
+  flex: 1;
+  text-align: left; 
+  color: #000000; 
+  font-family: system-ui, -apple-system, Helvetica, Arial, sans-serif;
+}
+.descricaolo{
+  font-size: 1.4vw;
+  margin-right: 20px;
+  line-height: 1.5;
+  flex: 1;
+  text-align: left; 
+  color: #000000; 
+  font-family: 'Georgia Pro', Georgia, serif;
+}
+.ilustracao{
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  text-align: center;
+}
+.ilustracao h1 {
+  font-size: 2.2em;
+  margin-bottom: 18px;
+  font-weight: bold;
+}
+.ilustracao h5 {
+  font-size: 1.1em;
+  font-weight: normal;
+  line-height: 1.6;
+  margin: 0 auto;
+  max-width: 700px;
+  text-align: justify;
+}
+
+
+input {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  padding: 15px;
+  background: #e8d08e;
+  color: #000;
+  font-size: 12pt;
+  box-shadow: 0px 9px 25px #836244;
+  outline: none;
+  box-sizing: border-box;
+}
+.boxforma1 {
+  display: flex;
+  background-color: #67AEF2;
+  border-radius: 15px;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1);
+  flex-direction: row;
+  align-items: center;
+  padding: 20px;
+  width: 85vw;
+  margin: 20px auto; 
+}
+
+.descricaoforma1 {
+  font-size: 2.4vw;
+  margin-left: 0;
+  line-height: 1.5;
+  flex: 1;
+  text-align: center; 
+  color: #000000; 
+  font-family: 'Georgia Pro', Georgia, serif;
+}
+.boxforma2 {
+  display: flex;
+  background-color: #D92A1A;
+  border-radius: 15px;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1);
+  flex-direction: row;
+  align-items: center;
+  padding: 20px;
+  width: 85vw;
+  margin: 20px auto; 
+}
+
+.descricaoforma2 {
+  font-size: 2.4vw;
+  margin-left: 0;
+  line-height: 1.5;
+  flex: 1;
+  text-align: center; 
+  color: #000000; 
+  font-family: 'Georgia Pro', Georgia, serif;
+}
+.boxforma3 {
+  display: flex;
+  background-color: #91FFB6;
+  border-radius: 15px;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1);
+  flex-direction: row;
+  align-items: center;
+  padding: 20px;
+  width: 85vw;
+  margin: 20px auto; 
+}
+
+.descricaoforma3 {
+  font-size: 2.4vw;
+  margin-left: 0;
+  line-height: 1.5;
+  flex: 1;
+  text-align: center; 
+  color: #000000; 
+  font-family: 'Georgia Pro', Georgia, serif;
+}
+.boxforma4 {
+  display: flex;
+  background-color: #FFE540;
+  border-radius: 15px;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1);
+  flex-direction: row;
+  align-items: center;
+  padding: 20px;
+  width: 85vw;
+  margin: 20px auto; 
+}
+
+.descricaoforma4 {
+  font-size: 2.4vw;
+  margin-left: 0;
+  line-height: 1.5;
+  flex: 1;
+  text-align: center; 
+  color: #000000; 
+  font-family: 'Georgia Pro', Georgia, serif;
+}
+.boxforma5 {
+  display: flex;
+  background-color: #9C744F;
+  border-radius: 15px;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1);
+  flex-direction: row;
+  align-items: center;
+  padding: 20px;
+  width: 85vw;
+  margin: 20px auto; 
+}
+
+.descricaoforma5 {
+  font-size: 2.4vw;
+  margin-left: 0;
+  line-height: 1.5;
+  flex: 1;
+  text-align: center; 
+  color: #000000; 
+  font-family: 'Georgia Pro', Georgia, serif;
+}
+.boxforma6 {
+  display: flex;
+  background-color: #DBE0DB;
+  border-radius: 15px;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1);
+  flex-direction: row;
+  align-items: center;
+  padding: 20px;
+  width: 85vw;
+  margin: 20px auto; 
+}
+
+.descricaoforma6 {
+  font-size: 2.4vw;
+  margin-left: 0;
+  line-height: 1.5;
+  flex: 1;
+  text-align: center; 
+  color: #000000; 
+  font-family: 'Georgia Pro', Georgia, serif;
+}
+.boxforma7 {
+  display: flex;
+  background-color: #F2B705;
+  border-radius: 15px;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1);
+  flex-direction: row;
+  align-items: center;
+  padding: 20px;
+  width: 85vw;
+  margin: 20px auto; 
+}
+
+.descricaoforma7 {
+  font-size: 2.4vw;
+  margin-left: 0;
+  line-height: 1.5;
+  flex: 1;
+  text-align: center; 
+  color: #000000; 
+  font-family: 'Georgia Pro', Georgia, serif;
+}
+.boxforma8 {
+  display: flex;
+  background-color: #D9556D;
+  border-radius: 15px;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1);
+  flex-direction: row;
+  align-items: center;
+  padding: 20px;
+  width: 85vw;
+  margin: 20px auto; 
+}
+
+.descricaoforma8 {
+  font-size: 2.4vw;
+  margin-left: 0;
+  line-height: 1.5;
+  flex: 1;
+  text-align: center; 
+  color: #000000; 
+  font-family: 'Georgia Pro', Georgia, serif;
+}
+/* Responsividade para imagem do mapa */
+.caixalocais img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Responsividade para tabela */
+.caixalocais table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow-x: auto;
+  display: block;
+}
+.caixalocais th, .caixalocais td {
+  padding: 8px;
+  text-align: left;
+  border: 1px solid #000000;
+}
+
+/* Media query para telas menores */
+@media (max-width: 700px) {
+  .caixalocais {
+    padding: 10px;
+  }
+  .caixalocais img {
+    width: 100%;
+    height: auto;
+  }
+  .caixalocais table {
+    font-size: 14px;
+  }
+  .ilustracao {
+    padding: 10px;
+    margin: 16px auto;
+    box-shadow: none;
+  }
+  .ilustracao h1 {
+    font-size: 1.3em;
+    margin-bottom: 10px;
+  }
+  .ilustracao h5 {
+    font-size: 0.98em;
+    max-width: 100%;
+    text-align: left;
+  }
+  header nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
